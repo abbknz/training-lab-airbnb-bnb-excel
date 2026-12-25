@@ -7,9 +7,15 @@
 
 I share this sample file to show my work and my skills in Excel. It is not a product and it is not for sale.
 
-This is the finished file of the video course "Airbnb & B&B Taxes in Excel", from the series "Tax & Business with Excel". You can open it and follow the videos.
+These are the files of the video course "Airbnb & B&B Taxes in Excel", from the series "Tax & Business with Excel". You can open them and follow the videos.
 
-## [Download the training lab file](../../releases/latest/download/TRAINING-LAB-ONLY-Airbnb-BnB-2026.xlsx)
+## [Download the finished file](../../releases/latest/download/TRAINING-LAB-ONLY-Airbnb-BnB-2026.xlsx)
+
+It has an invented year inside, so you see how the file works.
+
+## [Download the empty file](../../releases/latest/download/TRAINING-LAB-ONLY-Airbnb-BnB-2026-Empty.xlsx)
+
+It is the same file, without the invented year. You type your own practice numbers.
 
 The check boxes need Excel for Microsoft 365.
 
@@ -27,9 +33,11 @@ A person in Québec rents a room and a cottage to visitors. Some guests come fro
 
 One Excel workbook follows the money from the booking to the lines of the tax forms.
 
-- **14 sheets**, connected with named cells. You type in the yellow cells only.
-- **About 13,000 formulas.** No macros.
-- **All the rates are on one sheet**, with a link to the official page and the date when it was read.
+- **Two ways to use it.** The easy way: you have the totals of the year, and you type only the totals on the sheet My Totals. The long way: you type each booking and each bill.
+- **15 sheets**, connected with named cells. You type in the yellow cells only.
+- **More than 16,000 formulas.** No macros.
+- **A short rule and a link beside each part.** One click opens the official page.
+- **All the rates are on one sheet**, with the official page and the date when it was read.
 - **33 official examples** of Revenu Québec and the Canada Revenue Agency are calculated again on the sheet Checks. The file gives the official answer for all 33 (one of them has a rounding difference of 1 cent).
 - **A dashboard** shows the nights, the income and the profit of each unit.
 
@@ -37,8 +45,12 @@ One Excel workbook follows the money from the booking to the lines of the tax fo
 
 ```mermaid
 flowchart LR
-  S[Start] --> B[Bookings]
+  S[Start] --> T[My Totals]
+  S --> B[Bookings]
   R[Rates] --> B
+  T --> L
+  T --> G
+  T --> Y
   B --> P[Payout Check]
   B --> L[Tax on Lodging]
   B --> G[GST-QST]
@@ -56,13 +68,13 @@ flowchart LR
 
 ## Videos
 
-The course has 12 free videos on YouTube, in simple English. One new video comes out every day until January 2, 2027.
+The course has 12 free videos on YouTube, in simple English. One new video comes out every day until January 4, 2027.
 
 [Watch the course (YouTube playlist)](https://www.youtube.com/playlist?list=PLaSJW9JEHcLU)
 
 | Video | Subject | Excel practice |
 |---|---|---|
-| 1 | The full map: 3 taxes, 5 official steps | Sheet, cell, Name Box |
+| 1 | The full map: 3 taxes, and the easy way | Sheet, cell, Name Box |
 | 2 | Rental or business income? | Drop-down list, IF, OR, conditional formatting |
 | 3 | All the tax rates in one place | XLOOKUP, the $ sign, names for cells, ROUND |
 | 4 | Booking tracker, nights and dates | Table, dates, EDATE, data validation |
@@ -71,9 +83,9 @@ The course has 12 free videos on YouTube, in simple English. One new video comes
 | 7 | CITQ number and lost expenses | Safe division, days left, IF inside IF |
 | 8 | The 3.5% tax on lodging | ROUND, IFS, SUMIFS |
 | 9 | GST, QST and the $30,000 limit | Four quarters that move, compare two methods |
-| 10 | CCA and co-owners | MIN, MAX |
+| 10 | CCA, class 12 and co-owners | MIN, MAX |
 | 11 | Form TP-128 and a dashboard | Links between sheets, column chart |
-| 12 | Test and protect the file | ABS, IF, COUNTIF, Protect Sheet |
+| 12 | Test the file, and start your own in five steps | ABS, IF, COUNTIF, Protect Sheet |
 
 For video 5, you can also use the small practice file [payouts.csv](payouts.csv).
 
@@ -81,9 +93,10 @@ For video 5, you can also use the small practice file [payouts.csv](payouts.csv)
 
 | File | What it is |
 |---|---|
-| `TRAINING-LAB-ONLY-Airbnb-BnB-2026.xlsx` | The finished workbook |
+| `TRAINING-LAB-ONLY-Airbnb-BnB-2026.xlsx` | The finished workbook, with an invented year |
+| `TRAINING-LAB-ONLY-Airbnb-BnB-2026-Empty.xlsx` | The same workbook, empty |
 | `MANUAL.md` | The manual, sheet by sheet, with pictures |
-| `payouts.csv` | A small list of payouts to practise the CSV import |
+| `payouts.csv` | A small invented list of payouts to practise the CSV import |
 | `images` | The pictures of the manual |
 
 ## No advice, no warranty
