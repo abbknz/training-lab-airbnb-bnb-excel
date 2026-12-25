@@ -70,7 +70,7 @@ flowchart LR
 
 The course has 12 free videos on YouTube, in simple English. One new video comes out every day until January 4, 2027.
 
-[Watch the course (YouTube playlist)](https://www.youtube.com/playlist?list=PLaSJW9JEHcLU)
+[Watch the course (YouTube playlist)](https://www.youtube.com/playlist?list=PLEq1EM5tTJGg)
 
 | Video | Subject | Excel practice |
 |---|---|---|
